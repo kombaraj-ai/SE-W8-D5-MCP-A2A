@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #0a0b0f; --surface: #12131a; --border: #1e2030;
+    --text: #e4e5ed; --text-muted: #6b6e82; --text-dim: #444760;
+    --strands: #00b894; --mcp: #fdcb6e; --a2a: #e17055;
+    --success: #00cec9; --accent: #6c5ce7;
+}
+.stApp { background-color: var(--bg) !important; font-family: 'Outfit', sans-serif; }
+.main .block-container { max-width: 1100px; padding-top: 2rem; }
+h1, h2, h3 { font-family: 'Outfit', sans-serif !important; color: var(--text) !important; }
+section[data-testid="stSidebar"] { background-color: var(--surface) !important; border-right: 1px solid var(--border) !important; }
+[data-testid="stMetric"] { background-color: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 16px; }
+[data-testid="stMetricLabel"] { font-family: 'DM Mono', monospace !important; font-size: 11px !important; text-transform: uppercase; letter-spacing: 0.1em; }
+.stTabs [data-baseweb="tab-list"] { gap: 4px; border-bottom: 1px solid var(--border); }
+.stTabs [data-baseweb="tab"] { font-family: 'DM Mono', monospace; font-size: 13px; color: var(--text-muted); border-radius: 6px 6px 0 0; padding: 8px 20px; }
+.stTabs [aria-selected="true"] { color: var(--strands) !important; background-color: rgba(0,184,148,0.06) !important; border-bottom: 2px solid var(--strands) !important; }
+.stButton > button { font-family: 'Outfit', sans-serif; font-weight: 600; border-radius: 6px; }
+.stTextInput > div > div > input { font-family: 'DM Mono', monospace; background-color: rgba(0,0,0,0.3) !important; border: 1px solid var(--border) !important; color: var(--text) !important; border-radius: 6px; }
+.stTextInput > div > div > input:focus { border-color: var(--strands) !important; box-shadow: 0 0 0 1px var(--strands) !important; }
