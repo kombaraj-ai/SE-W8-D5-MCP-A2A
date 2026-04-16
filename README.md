@@ -44,7 +44,7 @@ A distributed multi-agent system built with the **AWS Strands Agents SDK**, **Mo
 
 ## Architecture
 
-![](docs\Architecture.png)
+![](docs/Architecture.png)
 
 ## Project Structure
 
